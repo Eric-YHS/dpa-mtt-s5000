@@ -1,0 +1,11 @@
+{
+  "run_id": "a01_seed_303",
+  "seed": 303,
+  "task": "A01",
+  "status": "completed",
+  "n_atoms": 72,
+  "equil_steps": 5000,
+  "prod_steps": 20000,
+  "sample_interval_steps": 10,
+  "n_frames": 2000
+}

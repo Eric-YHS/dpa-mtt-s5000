@@ -1,0 +1,11 @@
+{
+  "condition_id": "A01_2684K_0bar_npt_s303",
+  "velocity_seed": 303,
+  "temperature_K": 2684.0,
+  "pressure_bar": 0.0,
+  "ensemble": "NPT_iso",
+  "timestep_fs": 3.0,
+  "equilibration_steps": 5000,
+  "production_steps": 20000,
+  "sample_interval_steps": 10
+}

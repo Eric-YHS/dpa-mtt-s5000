@@ -1,0 +1,33 @@
+{
+  "task": "A08",
+  "files": [
+    {
+      "path": "ag25.npz",
+      "sha256": "61827d34fbf81fb4a765df62b76b1166c86055231fbddff2358ab8e9adbcae05"
+    },
+    {
+      "path": "ag25_npt.npz",
+      "sha256": "29178340a2f6d84b6c9c50daac6f11b751fd9510f5ece96afe1c3ba2097ccb82"
+    },
+    {
+      "path": "ag50.npz",
+      "sha256": "7fb125dd10a7bff77da0db2dde3d57726e6ec4f1095ff9076f194f37a09be9af"
+    },
+    {
+      "path": "ag50_npt.npz",
+      "sha256": "58d9408da79b5c7b78dfa91f621a45b46682e7832f74070d6eef10ee4bfd1b6b"
+    },
+    {
+      "path": "model_origin.json",
+      "sha256": "041f5b51e5bb4eb95f667cd9316c773a41d1d902ca1309d3e5e07f43f5fe08d2"
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "10e7652992427a1e2b62dc3e8081444d093445c38cb7fc00ae179a6199fe79c6"
+    },
+    {
+      "path": "scientific_judgment.json",
+      "sha256": "b252526b3dbb11c5108434421997c6527a757865dbc007db280adb98f7086217"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "dpa-s5000-recipe-rc5-3",
+  "task": "G06",
+  "learning_rate": {
+    "type": "exp",
+    "decay_steps": 350,
+    "start_lr": 0.002,
+    "stop_lr": 1e-06
+  },
+  "loss": {
+    "type": "ener",
+    "start_pref_e": 1.0,
+    "limit_pref_e": 50.0,
+    "start_pref_f": 100.0,
+    "limit_pref_f": 10.0,
+    "start_pref_v": 0.0,
+    "limit_pref_v": 0.0
+  },
+  "training": {
+    "training_data": {
+      "systems": [],
+      "batch_size": 1
+    },
+    "validation_data": {
+      "systems": [],
+      "batch_size": 1,
+      "numb_btch": 1
+    },
+    "numb_steps": 210000,
+    "seed": 42,
+    "disp_file": "lcurve.out",
+    "disp_freq": 2000,
+    "save_freq": 210000,
+    "save_ckpt": "model.ckpt"
+  }
+}

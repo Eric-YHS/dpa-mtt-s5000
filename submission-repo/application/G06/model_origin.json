@@ -1,0 +1,7 @@
+{
+  "task": "G06",
+  "model_sha256": "9a827e1120313b0cfc7122492cd34e6dd9f2f2793b0b7e95f7ef11a279eb4e13",
+  "base_pretrained_sha256": "f894ac16adfb7f5030d4fe4e2849db6c608f9c7074badfafb4a50c9b9afed00a",
+  "train_recipe": "train/recipes/G06.json",
+  "model_file": "model.ckpt.pt"
+}

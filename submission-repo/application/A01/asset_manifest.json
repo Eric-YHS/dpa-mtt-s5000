@@ -1,0 +1,77 @@
+{
+  "task": "A01",
+  "files": [
+    {
+      "path": "model_origin.json",
+      "sha256": "b989818cece22303b99553bb2f318a2c615070200707dc106719001152026a2f"
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "92bf6ea33a71b5fa1bcc5e857c48fff584ad913c84a3c3c1c6018873e5ab02e1"
+    },
+    {
+      "path": "runs/101/model_origin.json",
+      "sha256": "04d82ca5a25358953ad2567d1a26963a7a4db10c1656e2723a50ae7529ae79bd"
+    },
+    {
+      "path": "runs/101/prdf.csv",
+      "sha256": "4f1bbf1fc7f521670de668cf2bfe7e9d3bb2eb37fbffcbd1eb2eefc6fa8b8c99"
+    },
+    {
+      "path": "runs/101/run_summary.json",
+      "sha256": "b56ee30e682e43625842ae926577f6f008fa63e64ecc536f414337ab672cef76"
+    },
+    {
+      "path": "runs/101/simulation_conditions.json",
+      "sha256": "1d58ca3bfbfb306fd469b5bb4f249c025078863dc8a073d52d2a43d005e929a8"
+    },
+    {
+      "path": "runs/101/trajectory_sample.extxyz",
+      "sha256": "8e97662083af796221704ad0434b90433f38bae09a5f51d574b91dba9f64ad0c"
+    },
+    {
+      "path": "runs/202/model_origin.json",
+      "sha256": "04d82ca5a25358953ad2567d1a26963a7a4db10c1656e2723a50ae7529ae79bd"
+    },
+    {
+      "path": "runs/202/prdf.csv",
+      "sha256": "2d6a6a5008eea0b0f090718ac6e624f05c39db87dba35a9bd379f2f001e24c53"
+    },
+    {
+      "path": "runs/202/run_summary.json",
+      "sha256": "0ab3f84c8898fad89a89faba6745f5dd1a7f9961c48494696cf442e1516b0850"
+    },
+    {
+      "path": "runs/202/simulation_conditions.json",
+      "sha256": "ec63b919e1f1975c9e7870405c2060bc9ede2449003244d4b95955b7840d4c5e"
+    },
+    {
+      "path": "runs/202/trajectory_sample.extxyz",
+      "sha256": "a4e2f32640ab7548ccf2ab695036772a206a9aa0e0e57005188b7a683876643c"
+    },
+    {
+      "path": "runs/303/model_origin.json",
+      "sha256": "04d82ca5a25358953ad2567d1a26963a7a4db10c1656e2723a50ae7529ae79bd"
+    },
+    {
+      "path": "runs/303/prdf.csv",
+      "sha256": "9974514aacc3bf33a1a980da1dda8cf9fad3906a9519e0b8e2588d7429d930bb"
+    },
+    {
+      "path": "runs/303/run_summary.json",
+      "sha256": "b3dadd09cd22ad573458c625956d586fbec6cd3e153c0cc2014003c06c60042c"
+    },
+    {
+      "path": "runs/303/simulation_conditions.json",
+      "sha256": "020fc5264d38b4116d6250b76db555359c249cba8ad5ec0230154f898abae237"
+    },
+    {
+      "path": "runs/303/trajectory_sample.extxyz",
+      "sha256": "d1316c43abc05ca19b5b654c2480db350979b4386bb8ff93bdaf3b2151fffcf5"
+    },
+    {
+      "path": "scientific_judgment.json",
+      "sha256": "d000b8943ca4bfc081a7cf16370fbfe0b2e0cb902750e355a7e3fd2d9b9f2969"
+    }
+  ]
+}

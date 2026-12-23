@@ -1,0 +1,70 @@
+# Competition assets, local workspaces, scratch experiments & private metadata
+dpa-task/
+dpa-data/
+experiments/
+scratch/
+submit/
+AGENTS.md
+playground-arm.zip
+TWO_STAGE_V7_IMAGE_BUILD_SUCCESS
+
+# Keep only curated clean white-box releases (v10 official #3 & v11 finalized)
+docker/kernels/
+docker/patches/
+docker/Dockerfile
+docker/Dockerfile.draft
+docker/releases/v2/
+docker/releases/v3/
+docker/releases/v4/
+docker/releases/v5/
+docker/releases/v6/
+docker/releases/v7/
+docker/releases/v8/
+docker/releases/v9/
+
+# Exclude personal build receipts, presigned URLs, tarballs & account metadata inside v10/v11
+docker/releases/v10/*
+!docker/releases/v10/src/
+!docker/releases/v10/v10_gates_verification.log
+docker/releases/v11/*
+!docker/releases/v11/src/
+!docker/releases/v11/v11_gates_verification.log
+!docker/releases/v11/freeze_audit_vs_v10.txt
+
+# Exclude private group notes & personal setup runbooks
+docs/feishu-intel-*.md
+docs/kickoff-runbook.md
+
+# Keep only curated physics analysis & verification scripts in scripts/
+scripts/*
+!scripts/analysis/
+!scripts/app_a01_pipeline.py
+!scripts/app_a08_pipeline.py
+!scripts/app_g06_pipeline.py
+!scripts/build_manifest.sh
+!scripts/eval_val_rmse.py
+
+# Models, checkpoints, compiled binaries, archives & caches
+*.pt
+*.pt2
+*.pth
+*.ckpt
+*.so
+*.mubin
+*.tar
+*.tar.gz
+*.tar.xz
+*.tgz
+*.zip
+*.bin
+.env
+*.key
+*.pem
+*token*
+*secret*
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+{
+  "task": "A08",
+  "status": "completed",
+  "compositions": [
+    "ag25",
+    "ag50"
+  ],
+  "notes": "A08 3063 K 0 bar continuous damped 20ps NPT_iso (pdamp=0.5,drag=1.0) + 20ps NVT 1fs; self-trained merged train+val 100k DPA4C-Nano"
+}

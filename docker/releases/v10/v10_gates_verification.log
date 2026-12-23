@@ -1,0 +1,191 @@
+===FILE:/dev/shm/v10_gates_234.log===
+================ GATE 1B: STEP-0 EXACT 17-TENSOR PYTORCH FP32 AUTOGRAD CHECK ================
+  system_0000 (N= 36): |dE|/N=2.649e-07 eV/at | |dF_rmse|=9.056e-08 eV/A | max_all=2.188e-04 (freqs) | rad_max=2.188e-04 | nonfit_max=2.188e-04 | fit_max=1.828e-05
+  system_0001 (N= 64): |dE|/N=2.384e-07 eV/at | |dF_rmse|=6.387e-08 eV/A | max_all=5.272e-05 (re_w1) | rad_max=5.272e-05 | nonfit_max=5.272e-05 | fit_max=1.269e-05
+  system_0002 (N=144): |dE|/N=2.649e-07 eV/at | |dF_rmse|=9.644e-08 eV/A | max_all=7.569e-05 (freqs) | rad_max=7.569e-05 | nonfit_max=7.569e-05 | fit_max=8.572e-06
+
+================ GATE 2: OFFICIAL selftest_s5000.py --train-tasks A01,A08,G06 ================
+  selftest_s5000.py rc=0 in 295.4s
+{
+  "predict": {
+    "ready": {
+      "protocol": "dpa4-predict-stream/1.0",
+      "event": "ready",
+      "model_sha256": "f894ac16adfb7f5030d4fe4e2849db6c608f9c7074badfafb4a50c9b9afed00a",
+      "device": "MTT S5000",
+      "backend_device": "musa",
+      "mudnn_allow_tf32": false,
+      "musa_double_cast": "0"
+    },
+    "cases": {
+      "A01-S": {
+        "passed": true,
+        "atoms": 576,
+        "energy_diff_eV_per_atom": 1.1231495022911986e-07,
+        "force_rmse_eV_per_A": 4.946213923475476e-06,
+        "force_max_eV_per_A": 2.0484254324770745e-05,
+        "stress_max_diff_GPa": 2.306116098838018e-05,
+        "so3_rotation_ok": true,
+        "permutation_ok": true,
+        "triclinic_shear_ok": true
+      },
+      "A08-S": {
+        "passed": true,
+        "atoms": 256,
+        "energy_diff_eV_per_atom": 9.801515128415872e-07,
+        "force_rmse_eV_per_A": 8.58494799913669e-06,
+        "force_max_eV_per_A": 3.146949956089884e-05,
+        "stress_max_diff_GPa": 2.8960431023961064e-05,
+        "so3_rotation_ok": true,
+        "permutation_ok": true,
+        "triclinic_shear_ok": true
+      },
+      "G06-S": {
+        "passed": true,
+        "atoms": 144,
+        "energy_diff_eV_per_atom": 2.5738133915511855e-07,
+        "force_rmse_eV_per_A": 2.642619198436977e-06,
+        "force_max_eV_per_A": 8.14590384834446e-06,
+        "stress_max_diff_GPa": 1.940808144279549e-06,
+        "so3_rotation_ok": true,
+        "permutation_ok": true,
+        "triclinic_shear_ok": true
+      }
+    },
+    "stdout_pure_json": true,
+    "stdout_noise_lines": [],
+    "passed": true
+  },
+  "md": {
+    "passed": true,
+    "stdout_pure_json": true,
+    "stdout_noise_lines": [],
+    "short_nve": {
+      "passed": true,
+      "stdout_pure_json": true,
+      "stdout_noise_lines": [],
+      "verlet_rel_vel_max": 7.905513882121336e-07,
+      "nve_spread_eV_per_at": 5.270153514579256e-07
+    },
+    "perturb_rebuild": {
+      "passed": true,
+      "stdout_pure_json": true,
+      "stdout_noise_lines": [],
+      "disp0_A": 1.1354450813590145,
+      "force_delta_rmse": 0.6667864041906778
+    },
+    "production": {
+      "passed": true,
+      "stdout_pure_json": true,
+      "stdout_noise_lines": [],
+      "audit_keys_ok": true,
+      "dynamic_steps_ok": true,
+      "audit_values_ok": true,
+      "audit_frame0_predict_crosscheck": {
+        "passed": true,
+        "energy_diff_eV_per_atom": 1.0807222376267116e-07,
+        "force_rmse_eV_per_A": 2.6822965278015773e-06,
+        "force_max_eV_per_A": 1.6857940352110745e-05,
+        "stress_max_diff_GPa": 7.513201505382483e-06
+      },
+      "trapezoidal_kinematic_max_A": 2.5399473915083126e-07,
+      "mean_temp_decoupled": true,
+      "mean_temp_within_15pct": true,
+      "mean_temps_K": [
+        2691.7030403472777,
+        2700.819851530452,
+        2716.7107202933535
+      ],
+      "inst_temps_K": [
+        2695.364735371245,
+        2706.801360117666,
+        2727.5462566745723
+      ]
+    },
+    "ready": {
+      "event": "ready",
+      "mode": "production",
+      "backend": "dpa4c_musa_native_aot",
+      "warmup_steps": 10,
+      "warmup_s": 0.4605,
+      "atoms": 576,
+      "ensemble": "nvt"
+    },
+    "done": {
+      "event": "done",
+      "mode": "production",
+      "backend": "dpa4c_musa_native_aot",
+      "measure_steps": 60,
+      "elapsed_s": 0.014454,
+      "ms_per_step": 0.2409,
+      "peak_vram_mb": 662.62,
+      "summary_path": "/tmp/selftest-md-qm_qug8p/md_prod/md_summary.json",
+      "production_audit_path": "/tmp/selftest-md-qm_qug8p/md_prod/production_audit.npz"
+    }
+  },
+  "train": {
+    "passed": true,
+    "tasks": {
+      "A01": {
+        "passed": true,
+        "rc": 0,
+        "has_ckpt": true,
+        "has_frozen_pt2": true,
+        "has_batch_log": true,
+        "stderr_tail": ""
+      },
+      "A08": {
+        "passed": true,
+        "rc": 0,
+        "has_ckpt": true,
+        "has_frozen_pt2": true,
+        "has_batch_log": true,
+        "stderr_tail": ""
+      },
+      "G06": {
+        "passed": true,
+        "rc": 0,
+        "has_ckpt": true,
+        "has_frozen_pt2": true,
+        "has_batch_log": true,
+        "stderr_tail": ""
+      }
+    }
+  },
+  "ok": true
+}
+  GATE 2 OFFICIAL SELFTEST: 100% PASS (ok=true, pure JSON)!
+
+================ GATE 3: FULL E2E run_train.sh (G06 x3 SOLO + VIRIAL + OOD + A08 + A01) ================
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+  G06 E2E r0: wall=91.8s (6k,12k]=61.83us | ckpt=303413B pt2=2854019B | val E=0.6272(m=+0.0329,mx=2.09) F=72.156 s0=0.568 s1=0.696 s2=0.310 | dV_vs_stock=104.58 meV/at | W0=78.83 W3=2.08 | orig:( 3.2/  36.5) s+4:(18.6/ 100.1) s-4:(13.5/ 767.1) s-6:(42.6/ 818.7)
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+  G06 E2E r0 TRAIN(stride=2, 413 frames): E=0.5695(m=-0.0531) F=72.329 | out_bias Se=-3.740133 In=-1.865382
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+  G06 E2E r1: wall=91.4s (6k,12k]=63.92us | ckpt=303413B pt2=2853848B | val E=0.6272(m=+0.0329,mx=2.09) F=72.156 s0=0.568 s1=0.696 s2=0.310 | dV_vs_stock=104.60 meV/at | W0=78.82 W3=2.08 | orig:( 3.2/  36.5) s+4:(18.6/ 100.1) s-4:(13.5/ 767.0) s-6:(42.6/ 819.7)
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+  G06 E2E r2: wall=91.7s (6k,12k]=61.67us | ckpt=303413B pt2=2854002B | val E=0.6272(m=+0.0329,mx=2.09) F=72.156 s0=0.568 s1=0.696 s2=0.310 | dV_vs_stock=104.60 meV/at | W0=78.83 W3=2.08 | orig:( 3.2/  36.5) s+4:(18.6/ 100.1) s-4:(13.5/ 767.1) s-6:(42.6/ 818.7)
+  G06 E2E SOLO MEDIAN: 61.83 us/step (runs=[61.83, 63.92, 61.67]) -> proj G06=553.2x -> proj total=157.58x
+  A08 E2E CONFIRM: rc=0 wall=81.6s (6k,12k]= 35.70us | routed=train_v8 | ckpt=303413B pt2=2854452B
+  A01 E2E CONFIRM: rc=0 wall=101.9s (6k,12k]= 55.75us | routed=train_v8 | ckpt=303413B pt2=2852933B
+
+================ ALL V10 GATES 1B-4 PASSED! ================
+
+===FILE:/dev/shm/gpu0_solo_final.log===
+=== 1. SOLO UNCONTESTED (6000,12000] SPEED BENCHMARK ===
+  v7_orig (anchor=627.77x) : [54.47, 54.52] -> med=54.49 us/step
+  ek6_base                 : [61.85, 61.45, 61.42] -> med=61.45 us/step | rel_v7=556.7x -> total=157.74x
+  ek6_h2_450               : [88.22, 61.43, 115.42] -> med=88.22 us/step | rel_v7=387.8x -> total=148.52x
+  uf_k6k57_acq             : [60.93, 60.5] -> med=60.72 us/step | rel_v7=563.4x -> total=158.06x
+
+=== 2. CKPT & FROZEN.PT2 ARCHIVE INTEGRITY AUDIT (STOCK_30K vs OUR_EK6) ===
+  ckpt model keys match: True (count=41)
+  shape/dtype mismatches: 0 [] | non-finite tensors: 0
+  extra_state keys match: True
+  frozen.pt2 zip entry count: stock=96 ours=96 same_names=False
+  frozen.pt2 weight/constant entries: 0 sample=[]
+=== SOLO_FINAL_BENCH_DONE ===
+
+exit_code: 0

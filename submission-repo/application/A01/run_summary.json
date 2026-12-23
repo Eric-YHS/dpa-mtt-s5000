@@ -1,0 +1,10 @@
+{
+  "task": "A01",
+  "status": "completed",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "notes": "A01 2684 K 0 bar isotropic NPT 3 fs 5000+20000 steps"
+}

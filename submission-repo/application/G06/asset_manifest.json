@@ -1,0 +1,49 @@
+{
+  "task": "G06",
+  "files": [
+    {
+      "path": "300K/heat_current.csv",
+      "sha256": "3e5bdc73e021ffe3134a5bef87cef8e3fef3ac52c2d0cd1efcc8d781efa5aa67"
+    },
+    {
+      "path": "300K/observable.csv",
+      "sha256": "cb790cac9f73d786a3fc86fe17a8cff5590bd3c76c451ae2f96ce89f1a52ef67"
+    },
+    {
+      "path": "300K/simulation_conditions.csv",
+      "sha256": "ca7d2dcb7f4d0e72f3397133a5ddd776badda915631136cad94b0aa21c031b2b"
+    },
+    {
+      "path": "500K/heat_current.csv",
+      "sha256": "92850c65b0d09abe1ee1c6335d13cc4a47722763314c8d5fd01bc43b1f807327"
+    },
+    {
+      "path": "500K/observable.csv",
+      "sha256": "4f15a65ffe2f7b46380d3d9f55b207753d633e4d89b8827305baa82e5e75ef96"
+    },
+    {
+      "path": "500K/simulation_conditions.csv",
+      "sha256": "7697de3e935165aff633f5aad6988f9f006e8c6c9c2339b67ae3acd2a76d7e11"
+    },
+    {
+      "path": "model_origin.json",
+      "sha256": "440498d47a14a6d41e7b04c9ec49362abbee714b28c62765840e10bed6f74651"
+    },
+    {
+      "path": "phonon_forces.npz",
+      "sha256": "350a813e706fb88c6c8e00cb74a72e7601b4c13f8877617f0c84de55fa69704f"
+    },
+    {
+      "path": "relaxed_InSe_864.extxyz",
+      "sha256": "aad5b5eeffd13f95641a04a198582173b5c89b43d70e2529085f5366cee14020"
+    },
+    {
+      "path": "run_summary.json",
+      "sha256": "1af4de08477c960021ad371cc08d2a1fc32d73dcb764c65f9b638161bb68b499"
+    },
+    {
+      "path": "scientific_judgment.json",
+      "sha256": "002e67e68b0af106b758ac5667209f4510de0471e1642b8faf307e184af75f68"
+    }
+  ]
+}

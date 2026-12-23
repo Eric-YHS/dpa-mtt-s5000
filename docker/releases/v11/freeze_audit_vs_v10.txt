@@ -1,0 +1,13 @@
+=== FINAL :v11 vs :v10 BYTE-FOR-BYTE FREEZE AUDIT (292 MUBINS, 0 4KB PAGE SHIFTS) ===
+[v7_train] total=24 added=['emit_train_v19.py'] removed=[] modified=3
+  MOD v7_train/build_train_engine.py: 0e4e9279691d -> 1953633e671f
+  MOD v7_train/dpa4c_train_engine.cpp: eb72b984503b -> e343d46a4e7d
+  MOD v7_train/mtgpu_ir.py: 11a0580a586f -> c3142f30cb1e
+  ADD v7_train/emit_train_v19.py: 9a0b27688091
+[v8_train] total=27 added=[] removed=[] modified=0
+[infer] total=31 added=['emit_infer_v22.py'] removed=[] modified=3
+  MOD infer/build_infer_engine.py: f616096ba9d2 -> 16df2494be9f
+  MOD infer/dpa4c_infer_engine.cpp: 038cc211a3cd -> 1fffb36d04d3
+  MOD infer/infer_md_fast.py: 71b6da6588c2 -> a8ef149514e1
+  ADD infer/emit_infer_v22.py: 5eb3b07c7e0c
+TARBALL: 42e17b47cdadc2340834bcfb09775995010e34e48f4d827fd19eec2504315eb6  opt-src.tar.xz (400648 B)

@@ -1,0 +1,7 @@
+# Example Stage-2 Minimal Runtime Image (copies ONLY `/opt/dpa-opt` onto the official baseline image)
+# Usage:
+#   docker build -f docker/Dockerfile.example --build-arg BUILDER_IMAGE=dpa4-s5000-builder:v11 -t dpa4-s5000-opt:v11 .
+
+ARG BUILDER_IMAGE=dpa4-s5000-builder:v11
+FROM registry.dp.tech/dptech/dp/native/prod-4666715/4591218/dpa4-s5000-baseline:t4-r4-20261208
+COPY --from=${BUILDER_IMAGE} /opt/dpa-opt /opt/dpa-opt

@@ -1,0 +1,16 @@
+{
+  "task": "G06",
+  "status": "completed",
+  "temperatures_K": [
+    300,
+    500
+  ],
+  "seeds": [
+    298194001,
+    298194002,
+    298194003,
+    298194004,
+    298194005
+  ],
+  "notes": "G06 monolayer InSe 300K/500K 5x(20ps NVT + 100ps NVE) + 8x8x1 phonons"
+}

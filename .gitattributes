@@ -1,0 +1,12 @@
+# Enforce LF line endings so WSL / Linux / MTT S5000 containers never hit CRLF issues
+* text=auto eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+Dockerfile* text eol=lf
+manifest.sha256 text eol=lf

@@ -1,0 +1,509 @@
+
+==================== v11_final_status.json ====================
+{
+  "ok": true,
+  "jobs": {
+    "g0_selftest": {
+      "rc": 0,
+      "elapsed_s": 314.2,
+      "log": "/dev/shm/log_v11_fin_g0.txt"
+    },
+    "g1_edges": {
+      "rc": 0,
+      "elapsed_s": 339.8,
+      "log": "/dev/shm/log_v11_fin_g1.txt"
+    },
+    "g3_oracle": {
+      "rc": 0,
+      "elapsed_s": 339.8,
+      "log": "/dev/shm/log_v11_fin_g3.txt"
+    }
+  }
+}
+
+==================== log_v11_final_master.txt ====================
+B2_SRC_EXACT_MATCH: 82/82 files 100% SHA256 IDENTICAL to local opt-src.tar.xz!
+  [NATIVE OK] fit_ks16_v4_m4_noe         warps=12 smem=27648 args=17
+  [NATIVE OK] fit_ks4_m16_noe            warps=12 smem=30720 args=17
+  [NATIVE OK] fit_ks16_v4_m4_e           warps=12 smem=27648 args=17
+  [NATIVE OK] fit_ks4_m16_e              warps=12 smem=30720 args=17
+  [NATIVE OK] fit_ks4_mg_m16_u3_sram     warps=12 smem=24576 args=17
+  [NATIVE OK] sup_m4_ks8_u9_12_g06s_ns   warps=12 smem= 8448 args=31
+  [NATIVE OK] sup_m4_ks8_u9_12_g06s      warps=12 smem= 8448 args=31
+  [NATIVE OK] sup_m4_ks8_u9_12_a08s      warps=12 smem= 8448 args=31
+  [NATIVE OK] sup_m4_ks8_u9_12_ec_ns     warps=12 smem= 9984 args=31
+  [NATIVE OK] sup_m4_ks8_u9_12_ec        warps=12 smem= 9984 args=31
+  [NATIVE OK] sup_m4_ks8_u3_4_rr_ns      warps=12 smem= 8448 args=31
+  [NATIVE OK] sup_m4_ks8_u3_4_rr_ec      warps=12 smem= 8448 args=31
+  [NATIVE OK] sup_m12_2g_t4_ns           warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m12_2g_t4_ec           warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m12_16_flex_ns         warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m12_16_flex_ec         warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m16_ns_4x4_u6_6_ns     warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m16_ns_4x4_u6_6_ec     warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m16_s_k2_ns            warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m16_s_k2_ec            warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m16_s_4x4_u3_3_ns      warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m16_s_4x4_u3_3_ec      warps=12 smem=33536 args=31
+  [NATIVE OK] rfr_v16_bt                 warps=12 smem=31168 args=21
+  [NATIVE OK] rfr_v16_bt_bopt            warps=12 smem=31168 args=21
+  [NATIVE OK] rfr_m16_4x4_ks4_u3_3       warps=12 smem=31168 args=21
+  [NATIVE OK] rfr_1x4_ks1_u8p2           warps=12 smem=31168 args=21
+  [NATIVE OK] p1_v26_fi32_ns             warps= 4 smem=12160 args=15
+  [NATIVE OK] p1_v26_fi32_rc             warps= 4 smem=12160 args=15
+  [NATIVE OK] p1_v20_l2a64_vec_ns        warps= 4 smem=12096 args=15
+  [NATIVE OK] p1_v20_l2a64_vec_rc        warps= 4 smem=12096 args=15
+  [NATIVE OK] p1_v20_l2a64_str_ns        warps= 4 smem=12096 args=15
+  [NATIVE OK] p1_v20_l2a64_str_rc        warps= 4 smem=12096 args=15
+  [NATIVE OK] p1_v16_bt_ns               warps= 4 smem= 3968 args=15
+  [NATIVE OK] p1_v16_bt_rc               warps= 4 smem= 3968 args=15
+  [NATIVE OK] p1_v10_ec_cs_ls            warps= 4 smem= 3840 args=15
+  [NATIVE OK] p2s_v14_dual_e32_noz       warps= 4 smem= 1728 args=13
+  [NATIVE OK] p2s_v14_256_e32_rc         warps= 8 smem= 2432 args=13
+  [NATIVE OK] p2s_v14_dual_e16_rc        warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v14_dual_e16_noz       warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v14_dual_e16_nb        warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v14_dual_e8_rc         warps= 4 smem= 3840 args=13
+  [NATIVE OK] p2s_v14_dual_e8_nb         warps= 4 smem= 3840 args=13
+  [NATIVE OK] p2s_v14_dual_e4_rc         warps= 4 smem= 6656 args=13
+  [NATIVE OK] p2s_v14_dual_e4_nb         warps= 4 smem= 6656 args=13
+  [NATIVE OK] p2s_v15_pf_e4_nb           warps= 4 smem= 6656 args=13
+  [NATIVE OK] p2s_v15_pf_e4_rc           warps= 4 smem= 6656 args=13
+  [NATIVE OK] p2s_v16_trim_e4_nb         warps= 4 smem= 6656 args=13
+  [NATIVE OK] p2s_v16_trim_e4_rc         warps= 4 smem= 6656 args=13
+  [NATIVE OK] p2s_v16_trim_e8_nb         warps= 4 smem= 3840 args=13
+  [NATIVE OK] p2s_v16_trim_e8_rc         warps= 4 smem= 3840 args=13
+  [NATIVE OK] p2s_v16_trim_e16_nb        warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v16_trim_e16_rc        warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v16_trim_e32_nb        warps= 4 smem= 1728 args=13
+  [NATIVE OK] p2s_v16_trim_e32_rc        warps= 4 smem= 1728 args=13
+  [NATIVE OK] p2s_v16_b32_e16_nb         warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v16_b32_e16_rc         warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v11_jit_128_e16        warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v11_jit_128_e8         warps= 4 smem= 3840 args=13
+  [NATIVE OK] p2s_v11_jit_128_e4         warps= 4 smem= 6656 args=13
+  [NATIVE OK] rof_nat_64                 warps= 2 smem= 1024 args=10
+  [NATIVE OK] rof_nat_128                warps= 4 smem= 1024 args=10
+  [NATIVE OK] rof_shfl_32                warps= 4 smem= 1024 args=10
+  [NATIVE OK] roba_lr_32                 warps= 4 smem=12800 args= 8
+  [NATIVE OK] roba_nat_4t                warps= 8 smem=12800 args= 8
+  [NATIVE OK] p1_nat_e8_f32              warps= 4 smem= 1088 args=14
+  [NATIVE OK] p1_nat_e16_f32             warps= 4 smem= 1088 args=14
+  [NATIVE OK] p1_nat_e32_f32             warps= 4 smem= 1088 args=14
+  [NATIVE OK] p2s_gtilde_nostash_e4      warps= 4 smem= 6720 args=14
+  [NATIVE OK] p2s_gtilde_nostash_e8      warps= 4 smem= 3904 args=14
+  [NATIVE OK] p2s_gtilde_nostash_e16     warps= 4 smem= 2496 args=14
+  [NATIVE OK] p2s_gtilde_nostash_e32     warps= 4 smem= 1792 args=14
+  [NATIVE OK] p1_nat_e8_f64              warps= 4 smem= 1024 args=15
+  [NATIVE OK] p2s_nat_e8_f64_novir       warps= 4 smem= 6976 args=17
+  [NATIVE OK] p2s_nat_e8_f64_vir         warps= 4 smem=16192 args=17
+  [NATIVE OK] p2s_nat_e16_f64_novir      warps= 4 smem= 5568 args=17
+  [NATIVE OK] p2s_nat_e16_f64_vir        warps= 4 smem=14784 args=17
+  [NATIVE OK] nh_step1_nat               warps= 4 smem=    0 args=16
+  [NATIVE OK] nh_step1_f32f_128          warps= 4 smem=    0 args=16
+  [NATIVE OK] nh_step1_f32f_128_nc       warps= 4 smem=    0 args=16
+  [NATIVE OK] nh_step1_f32f_256          warps= 8 smem=    0 args=16
+  [NATIVE OK] nh_step1_f32f_256_nc       warps= 8 smem=    0 args=16
+  [NATIVE OK] verlet_step1_nat           warps= 4 smem=    0 args=16
+  [NATIVE OK] verlet_step2_nat           warps= 4 smem= 1024 args= 7
+  [NATIVE OK] verlet_step2_nh_lb_v2_128  warps= 4 smem=  288 args=14
+  [NATIVE OK] verlet_step2_nh_lb_v2_256  warps= 8 smem=  288 args=14
+  [NATIVE OK] nh_chain_nat               warps= 1 smem=  256 args=10
+  [NATIVE OK] apply_vscale_nat           warps= 4 smem=    0 args= 3
+  [NATIVE OK] integ_1p_256_v2            warps= 8 smem=  512 args=23
+  [NATIVE OK] integ_1p_256_nc            warps= 8 smem=  512 args=23
+  [NATIVE OK] integ_1p_1024_v2           warps=32 smem=  512 args=23
+  [NATIVE OK] integ_1p_1024_nc           warps=32 smem=  512 args=23
+  [NATIVE OK] integ_coop_v10_64_sc       warps= 2 smem=  280 args=21
+  [NATIVE OK] integ_coop_v10_64_nc       warps= 2 smem=   24 args=23
+  [NATIVE OK] integ_coop_v10_96_sc       warps= 3 smem=  280 args=21
+  [NATIVE OK] integ_coop_v10_96_nc       warps= 3 smem=   32 args=23
+  [NATIVE OK] integ_coop_v10_288_sc      warps= 9 smem=  280 args=21
+  [NATIVE OK] integ_coop_v10_288_nc      warps= 9 smem=   80 args=23
+  [NATIVE OK] integ_coop_v10_320_sc      warps=10 smem=  280 args=21
+  [NATIVE OK] integ_coop_v10_320_nc      warps=10 smem=   88 args=23
+  [NATIVE OK] integ_coop_v10_352_sc      warps=11 smem=  280 args=21
+  [NATIVE OK] integ_coop_v10_352_nc      warps=11 smem=   96 args=23
+  [NATIVE OK] integ_coop_v10_512_sc      warps=16 smem=  280 args=21
+  [NATIVE OK] integ_coop_v10_512_nc      warps=16 smem=  136 args=23
+  [NATIVE OK] step2_nh_step1_nospill_1024 warps=32 smem= 8224 args=23
+  [NATIVE OK] sync_pos_to_p64_nat        warps= 4 smem=    0 args= 5
+  [NATIVE OK] copy_f64_to_f32_nat        warps= 4 smem=    0 args= 3
+  [NATIVE OK] cond_zero_i32_nat          warps= 4 smem=    0 args= 4
+  [NATIVE OK] cond_wrap_bin_nat          warps= 4 smem=    0 args=22
+  [NATIVE OK] cond_wrap_bin_f32          warps= 8 smem=    0 args=22
+  [NATIVE OK] cond_wrap_nobin_nat        warps= 4 smem=    0 args=22
+  [NATIVE OK] cond_nbr_cell_sram_l32     warps= 4 smem=   80 args=17
+  [NATIVE OK] cond_nbr_cell_sram_l16     warps= 4 smem=   96 args=17
+  [NATIVE OK] cond_nbr_cc2_4             warps= 4 smem= 3264 args=16
+  [NATIVE OK] cond_nbr_cc2_384_l8        warps=12 smem= 3328 args=16
+  [NATIVE OK] cond_nbr_mask_w4           warps= 4 smem=    0 args=17
+  [NATIVE OK] cond_nbr_direct_nat        warps= 4 smem=    0 args=15
+  [NATIVE OK] cond_clear_reb_nat         warps= 1 smem=    0 args= 2
+  [NATIVE OK] fp64_sum1_s1_nat           warps= 8 smem= 2048 args= 4
+  [NATIVE OK] fp64_sum1_s9_nat           warps= 8 smem= 2048 args= 4
+  [NATIVE OK] fp64_sum2_nat              warps= 1 smem=  256 args= 3
+  [NATIVE OK] sup_m4_g06s_xy_ns          warps=12 smem= 8448 args=31
+  [NATIVE OK] sup_m4_g06s_xy_ec          warps=12 smem= 8448 args=31
+  [NATIVE OK] sup_m4_a01s_tri_opt_ns     warps=12 smem= 9984 args=31
+  [NATIVE OK] sup_m4_a01s_tri_opt_ec     warps=12 smem= 9984 args=31
+  [NATIVE OK] sup_m4_a08s_or_ec          warps=12 smem= 9984 args=31
+  [NATIVE OK] sup_m4_gm_t4_xy_ns         warps=12 smem= 8448 args=31
+  [NATIVE OK] sup_m4_gm_t4_xy_ec         warps=12 smem= 8448 args=31
+  [NATIVE OK] p1_v29_a32_k2_sc_ns        warps= 2 smem= 5504 args=15
+  [NATIVE OK] p1_v29_a32_k2_sc_rc        warps= 2 smem= 5504 args=15
+  [NATIVE OK] p2s_v18_dl32_e16_nb        warps= 1 smem=    0 args=13
+  [NATIVE OK] p2s_v18_dl32_e16_rc        warps= 1 smem=    0 args=13
+  [NATIVE OK] p2s_v18_dl128_ilp_nb       warps= 4 smem=    0 args=13
+  [NATIVE OK] p2s_v18_dl128_ilp_rc       warps= 4 smem=    0 args=13
+  [NATIVE OK] p2s_nat_e1_f32_vir         warps= 2 smem=12352 args=14
+  [NATIVE OK] p2s_nat_e1_f32_novir       warps= 2 smem=12352 args=14
+  [NATIVE OK] copy_f32_to_f64_nat        warps= 4 smem=    0 args= 3
+  [NATIVE OK] sup_m12_16_flex_or_ns      warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m12_16_flex_or_ec      warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m16_s_k2_xy_ns         warps=12 smem=33536 args=31
+  [NATIVE OK] sup_m16_s_k2_xy_ec         warps=12 smem=33536 args=31
+  [NATIVE OK] p1_v20_l_or_ns             warps= 4 smem=12160 args=15
+  [NATIVE OK] p1_v20_l_or_rc             warps= 4 smem=12160 args=15
+  [NATIVE OK] p1_v20_l_tri_ns            warps= 4 smem=12160 args=15
+  [NATIVE OK] p1_v20_l_tri_rc            warps= 4 smem=12160 args=15
+  [NATIVE OK] p1_v20_l_full_ns           warps= 4 smem=12160 args=15
+  [NATIVE OK] p1_v20_l_full_rc           warps= 4 smem=12160 args=15
+  [NATIVE OK] rfr_fp16x6_m32_3b          warps=12 smem=48320 args=21
+  [NATIVE OK] rfr_fp16x6_m32_4b          warps=12 smem=48320 args=21
+  [NATIVE OK] p2s_v19_tr192_e32_nb       warps= 6 smem= 2080 args=13
+  [NATIVE OK] p2s_v19_dl128_e64_nb       warps= 4 smem=    0 args=13
+  [NATIVE OK] p2s_v19_tr192_e32_rc       warps= 6 smem= 2080 args=13
+  [NATIVE OK] p2s_v19_dl128_e64_rc       warps= 4 smem=    0 args=13
+  [NATIVE OK] p2s_v16_trim_e4_nol1p_nb   warps= 4 smem= 6656 args=13
+  [NATIVE OK] p2s_v16_trim_e4_nol1p_rc   warps= 4 smem= 6656 args=13
+  [NATIVE OK] p2s_v16_trim_e16_nol1p_nb  warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v16_trim_e16_nol1p_rc  warps= 4 smem= 2432 args=13
+  [NATIVE OK] p2s_v16_e16a4_nb           warps= 2 smem= 1728 args=13
+  [NATIVE OK] p2s_v16_e16a4_rc           warps= 2 smem= 1728 args=13
+  [NATIVE OK] integ_coop_v10_64_b32_nc   warps= 2 smem=   24 args=23
+  [NATIVE OK] integ_1p_192_e_v2          warps= 6 smem=  544 args=23
+  [NATIVE OK] integ_1p_192_e_nc          warps= 6 smem=  544 args=23
+  [NATIVE OK] v21_sup_m4_5g_xy_ns        warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_5g_xy_ec        warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_5g_full_ns      warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_5g_full_ec      warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_or_ilp_ns    warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_or_ilp_ec    warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_tri_ilp_ns   warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_tri_ilp_ec   warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_full_ilp_ns  warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_full_ilp_ec  warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_xy_ns        warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_xy_ec        warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_full_ns      warps=12 smem= 8448 args=31
+  [NATIVE OK] v21_sup_m4_3g_full_ec      warps=12 smem= 8448 args=31
+  [NATIVE OK] p2s_v21_dl128_e64_ub0_nb   warps= 4 smem=    0 args=13
+  [NATIVE OK] p2s_v21_s2p_e32_nb         warps= 4 smem= 1728 args=13
+  [NATIVE OK] p2s_v21_dl128_e16_nb       warps= 4 smem=    0 args=13
+  [NATIVE OK] p2s_v21_dl128_e64_ub0_rc   warps= 4 smem=    0 args=13
+  [NATIVE OK] p2s_v21_s2p_e32_rc         warps= 4 smem= 1728 args=13
+  [NATIVE OK] p2s_v21_dl128_e16_rc       warps= 4 smem=    0 args=13
+  [NATIVE OK] v21_m12_tri_rot_ns         warps=12 smem=33536 args=31
+  [NATIVE OK] v21_m12_tri_rot_ec         warps=12 smem=33536 args=31
+  [NATIVE OK] v21_m12_full_rot_ns        warps=12 smem=33536 args=31
+  [NATIVE OK] v21_m12_full_rot_ec        warps=12 smem=33536 args=31
+  [NATIVE OK] v21_flex_or_u6p2_ns        warps=12 smem=33536 args=31
+  [NATIVE OK] v21_flex_or_u6p2_ec        warps=12 smem=33536 args=31
+  [NATIVE OK] v21_flex_full_u6p2_ns      warps=12 smem=33536 args=31
+  [NATIVE OK] v21_flex_full_u6p2_ec      warps=12 smem=33536 args=31
+  [NATIVE OK] v21_ks2_xy_pack_ns         warps=12 smem=33536 args=31
+  [NATIVE OK] v21_ks2_xy_pack_ec         warps=12 smem=33536 args=31
+  [NATIVE OK] v21_ks2_full_pack_ns       warps=12 smem=33536 args=31
+  [NATIVE OK] v21_ks2_full_pack_ec       warps=12 smem=33536 args=31
+  [NATIVE OK] p2s_v21_s2p_e8_ub0_nb      warps= 4 smem= 3840 args=13
+  [NATIVE OK] p2s_v21_s2p_e8_ub0_rc      warps= 4 smem= 3840 args=13
+  [NATIVE OK] integ_coop_v21_64_b64_nc   warps= 2 smem=   56 args=23
+  [NATIVE OK] p1_v21_l_a32l4_or_ns       warps= 4 smem= 6784 args=15
+  [NATIVE OK] p1_v21_l_a32l4_or_rc       warps= 4 smem= 6784 args=15
+  [NATIVE OK] p1_v21_l_a32l4_tri_ns      warps= 4 smem= 6784 args=15
+  [NATIVE OK] p1_v21_l_a32l4_tri_rc      warps= 4 smem= 6784 args=15
+  [NATIVE OK] p1_v21_l_a32l4_full_ns     warps= 4 smem= 6784 args=15
+  [NATIVE OK] p1_v21_l_a32l4_full_rc     warps= 4 smem= 6784 args=15
+100% Offline CPU built 202 native MTGPU .mubins in 43.77s!
+Compiling C++ engine: /opt/ub/bin/g++ -O3 -std=c++17 -shared -fPIC -I/opt/ub-musa/include -I/usr/local/musa/include /dev/shm/v11_src/infer/dpa4c_infer_engine.cpp -o /dev/shm/v11_opt/libdpa4c_infer.so -L/usr/local/musa/lib -lmusart -ldl -Wl,-rpath,/usr/local/musa/lib
+Built /dev/shm/v11_opt/libdpa4c_infer.so (146856 bytes)
+INFER_CLEAN_REBUILD_DONE in 47.6s
+FINAL_292_SPILL_AUDIT_PASS: 292/292 mubins 0B local spill!
+FINAL_PAGE_DIFFS_4KB = 0 (EXACT v10 GPU VA LAYOUT PRESERVED!)
+FIN_JOB g0_selftest (GPU 0): rc=0 in 314.2s
+FIN_JOB g1_edges (GPU 1): rc=0 in 339.8s
+FIN_JOB g3_oracle (GPU 3): rc=0 in 339.8s
+ALL_FINAL_GATES_DONE ok=True
+
+
+==================== log_v11_fin_g0.txt ====================
+================ GATE 1B: STEP-0 EXACT 17-TENSOR PYTORCH FP32 AUTOGRAD CHECK ================
+  system_0000 (N= 36): |dE|/N=1.589e-07 eV/at | |dF_rmse|=8.050e-08 eV/A | max_all=2.186e-04 (freqs) | rad_max=2.186e-04 | nonfit_max=2.186e-04 | fit_max=1.882e-05
+  system_0001 (N= 64): |dE|/N=5.960e-08 eV/at | |dF_rmse|=4.790e-08 eV/A | max_all=5.312e-05 (re_w1) | rad_max=5.312e-05 | nonfit_max=5.312e-05 | fit_max=1.189e-05
+  system_0002 (N=144): |dE|/N=3.179e-07 eV/at | |dF_rmse|=8.806e-08 eV/A | max_all=7.563e-05 (freqs) | rad_max=7.563e-05 | nonfit_max=7.563e-05 | fit_max=8.572e-06
+  GATE 1B PASS!
+
+================ GATE 2: OFFICIAL selftest_s5000.py --train-tasks A01,A08,G06 ================
+  selftest_s5000.py rc=0 in 302.4s
+{
+  "predict": {
+    "ready": {
+      "protocol": "dpa4-predict-stream/1.0",
+      "event": "ready",
+      "model_sha256": "f894ac16adfb7f5030d4fe4e2849db6c608f9c7074badfafb4a50c9b9afed00a",
+      "device": "MTT S5000",
+      "backend_device": "musa",
+      "mudnn_allow_tf32": false,
+      "musa_double_cast": "0"
+    },
+    "cases": {
+      "A01-S": {
+        "passed": true,
+        "atoms": 576,
+        "energy_diff_eV_per_atom": 9.657301171096657e-08,
+        "force_rmse_eV_per_A": 4.909135678621598e-06,
+        "force_max_eV_per_A": 1.8867633639452208e-05,
+        "stress_max_diff_GPa": 2.2279083968790303e-05,
+        "so3_rotation_ok": true,
+        "permutation_ok": true,
+        "triclinic_shear_ok": true
+      },
+      "A08-S": {
+        "passed": true,
+        "atoms": 256,
+        "energy_diff_eV_per_atom": 1.013904680213784e-06,
+        "force_rmse_eV_per_A": 8.603302642827518e-06,
+        "force_max_eV_per_A": 3.184724187121901e-05,
+        "stress_max_diff_GPa": 2.7814195789233054e-05,
+        "so3_rotation_ok": true,
+        "permutation_ok": true,
+        "triclinic_shear_ok": true
+      },
+      "G06-S": {
+        "passed": true,
+        "atoms": 144,
+        "energy_diff_eV_per_atom": 2.5738133915511855e-07,
+        "force_rmse_eV_per_A": 2.642619198436977e-06,
+        "force_max_eV_per_A": 8.14590384834446e-06,
+        "stress_max_diff_GPa": 1.940808144279549e-06,
+        "so3_rotation_ok": true,
+        "permutation_ok": true,
+        "triclinic_shear_ok": true
+      }
+    },
+    "stdout_pure_json": true,
+    "stdout_noise_lines": [],
+    "passed": true
+  },
+  "md": {
+    "passed": true,
+    "stdout_pure_json": true,
+    "stdout_noise_lines": [],
+    "short_nve": {
+      "passed": true,
+      "stdout_pure_json": true,
+      "stdout_noise_lines": [],
+      "verlet_rel_vel_max": 7.916159092277747e-07,
+      "nve_spread_eV_per_at": 5.192635015305314e-07
+    },
+    "perturb_rebuild": {
+      "passed": true,
+      "stdout_pure_json": true,
+      "stdout_noise_lines": [],
+      "disp0_A": 1.1380884800334037,
+      "force_delta_rmse": 0.6419377327095241
+    },
+    "production": {
+      "passed": true,
+      "stdout_pure_json": true,
+      "stdout_noise_lines": [],
+      "audit_keys_ok": true,
+      "dynamic_steps_ok": true,
+      "audit_values_ok": true,
+      "audit_frame0_predict_crosscheck": {
+        "passed": true,
+        "energy_diff_eV_per_atom": 1.1320743295881483e-07,
+        "force_rmse_eV_per_A": 2.7238669596844598e-06,
+        "force_max_eV_per_A": 1.7758973172021797e-05,
+        "stress_max_diff_GPa": 6.6810292316255016e-06
+      },
+      "trapezoidal_kinematic_max_A": 2.5400147547977384e-07,
+      "mean_temp_decoupled": true,
+      "mean_temp_within_15pct": true,
+      "mean_temps_K": [
+        2691.703036677904,
+        2700.8198486485735,
+        2716.710716851333
+      ],
+      "inst_temps_K": [
+        2695.3647296630174,
+        2706.8013600434942,
+        2727.5462509066742
+      ]
+    },
+    "ready": {
+      "event": "ready",
+      "mode": "production",
+      "backend": "dpa4c_musa_native_aot",
+      "warmup_steps": 10,
+      "warmup_s": 0.4254,
+      "atoms": 576,
+      "ensemble": "nvt"
+    },
+    "done": {
+      "event": "done",
+      "mode": "production",
+      "backend": "dpa4c_musa_native_aot",
+      "measure_steps": 60,
+      "elapsed_s": 0.014175,
+      "ms_per_step": 0.2363,
+      "peak_vram_mb": 704.45,
+      "summary_path": "/tmp/selftest-md-qtcio_tx/md_prod/md_summary.json",
+      "production_audit_path": "/tmp/selftest-md-qtcio_tx/md_prod/production_audit.npz"
+    }
+  },
+  "train": {
+    "passed": true,
+    "tasks": {
+      "A01": {
+        "passed": true,
+        "rc": 0,
+        "has_ckpt": true,
+        "has_frozen_pt2": true,
+        "has_batch_log": true,
+        "stderr_tail": ""
+      },
+      "A08": {
+        "passed": true,
+        "rc": 0,
+        "has_ckpt": true,
+        "has_frozen_pt2": true,
+        "has_batch_log": true,
+        "stderr_tail": ""
+      },
+      "G06": {
+        "passed": true,
+        "rc": 0,
+        "has_ckpt": true,
+        "has_frozen_pt2": true,
+        "has_batch_log": true,
+        "stderr_tail": ""
+      }
+    }
+  },
+  "ok": true
+}
+  GATE 2 OFFICIAL SELFTEST: 100% PASS (ok=true, pure JSON)!
+
+=== GPU 0 (GATES 1B + 2) ALL PASS ===
+
+
+==================== log_v11_fin_g1.txt ====================
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+=== [GATE 4B / GPU 1] :v11 EDGE-CASE + FALLBACK REGRESSION SUITE ===
+  [NVE+PTB G06-S] PASS | trap=1.45e-07 |dE|/N=1.51e-07 F_RMSE=3.46e-06
+  [NVE+PTB A08-S] PASS | trap=9.10e-07 |dE|/N=5.53e-07 F_RMSE=9.37e-06
+  [NVE+PTB A01-S] PASS | trap=3.44e-07 |dE|/N=1.38e-07 F_RMSE=5.63e-06
+  [NVE+PTB G06-M] PASS | trap=1.63e-07 |dE|/N=1.75e-07 F_RMSE=4.59e-06
+  [NVE+PTB A01-M] PASS | trap=3.15e-07 |dE|/N=4.51e-08 F_RMSE=6.45e-06
+  [NVE+PTB A08-M] PASS | trap=1.29e-06 |dE|/N=7.91e-07 F_RMSE=9.24e-06
+  [NVE+PTB G06-L] PASS | trap=2.36e-07 |dE|/N=1.02e-07 F_RMSE=6.99e-06
+  [NVE+PTB A01-L] PASS | trap=5.44e-07 |dE|/N=1.17e-07 F_RMSE=9.17e-06
+  [NVE+PTB A08-L] PASS | trap=1.87e-06 |dE|/N=8.96e-07 F_RMSE=1.14e-05
+  [ODD-N   G06-S N=  143] PASS | |dE|/N=2.62e-07 F_RMSE=3.17e-06 F_max=1.21e-05 dS=1.36e-06
+  [ODD-N   A08-S N=  253] PASS | |dE|/N=6.38e-07 F_RMSE=8.81e-06 F_max=3.38e-05 dS=1.88e-05
+  [ODD-N   A01-M N= 1941] PASS | |dE|/N=6.90e-08 F_RMSE=6.24e-06 F_max=4.64e-05 dS=1.40e-05
+  [ODD-N   A08-M N= 2045] PASS | |dE|/N=7.28e-07 F_RMSE=9.09e-06 F_max=5.16e-05 dS=2.01e-05
+  [ODD-N   G06-L N= 3455] PASS | |dE|/N=8.77e-08 F_RMSE=6.72e-06 F_max=7.07e-05 dS=2.29e-06
+  [ODD-N   A01-L N=15535] PASS | |dE|/N=1.02e-07 F_RMSE=9.00e-06 F_max=1.08e-04 dS=1.53e-05
+  [ODD-N   A08-L N=16381] PASS | |dE|/N=9.04e-07 F_RMSE=1.09e-05 F_max=7.29e-05 dS=1.54e-05
+  [SLAB    N=4608 h=8.1A] PASS | |dE|/N=1.50e-06 F_RMSE=4.74e-06 F_max=2.33e-05 dS=3.79e-06
+  [UNROT   G06-S full-cell] PASS | |dE|/N=2.23e-07 F_RMSE=2.85e-06
+  [UNROT   A08-S full-cell] PASS | |dE|/N=4.94e-07 F_RMSE=8.76e-06
+  [UNROT   A01-M full-cell] PASS | |dE|/N=1.73e-08 F_RMSE=6.10e-06
+  [UNROT   A08-M full-cell] PASS | |dE|/N=6.47e-07 F_RMSE=9.16e-06
+  [UNROT   G06-L full-cell] PASS | |dE|/N=6.37e-08 F_RMSE=6.23e-06
+  [UNROT   A01-L full-cell] PASS | |dE|/N=9.21e-08 F_RMSE=8.68e-06
+  [K=5 FALLBACK] PASS | backend=lammps_graph_bridge elapsed=0.027824s
+=== [GATE 4B / GPU 1] OVERALL: ALL PASS (335.4s) ===
+
+
+==================== log_v11_g2.txt ====================
+=== [GATE 3A / GPU 2] FULL E2E TRAINING ACCURACY (G06 v11 vs v10 + OOD + CKPT + A08 + A01) ===
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+  G06 v10 REF: wall=117.8s (6k,12k]=89.20us | val E=0.6272(m=+0.0330) F=72.156 s0=0.568 s1=0.696 s2=0.310
+  G06 v11 NEW: wall=92.1s (6k,12k]=54.43us | val E=0.6273(m=+0.0329,mx=2.09) F=72.156 s0=0.568 s1=0.696 s2=0.310 | W0=78.83 W3=2.08 | ckpt_keys=41 pt2_zip=96
+  G06 v11 vs v10 PARITY: dV_rms=0.052 meV/at | OOD_diff(meV/at / meV/A): orig:( 0.00/  0.01) s+4:( 0.01/  0.05) s-4:( 0.01/  0.75) s-6:( 0.02/  5.04)
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+  G06 v11 TRAIN(stride=2, 413 frames): E=0.5695(m=-0.0530) F=72.330 | out_bias Se=-3.740133 In=-1.865382
+  A08 E2E CONFIRM: rc=0 wall=81.3s (6k,12k]= 35.48us | routed=train_v8 | ckpt=303413B pt2=2854258B
+  A01 E2E CONFIRM: rc=0 wall=101.1s (6k,12k]= 55.20us | routed=train_v8 | ckpt=303413B pt2=2852742B
+=== [GATE 3A / GPU 2] ALL PASS (440.1s) ===
+
+
+==================== log_v11_fin_g3.txt ====================
+To get the best performance, it is recommended to adjust the number of threads by setting the environment variables OMP_NUM_THREADS, DP_INTRA_OP_PARALLELISM_THREADS, and DP_INTER_OP_PARALLELISM_THREADS. See https://deepmd.rtfd.io/parallelism/ for more information.
+You can use the environment variable DP_INFER_BATCH_SIZE tocontrol the inference batch size (nframes * natoms). The default value is 1024.
+=== [GATE 5 / GPU 3] :v11 54/54 GPU DeepPot(FP64, allow_tf32=False) ORACLE + KINEMATICS ===
+  [ORACLE G06-S 6/6] PASS | |dE|/N=2.59e-07 F_RMSE=3.40e-06 F_max=1.32e-05 dS_GPa=1.39e-06 trap_A=1.68e-07
+  [ORACLE A08-S 6/6] PASS | |dE|/N=6.11e-07 F_RMSE=8.61e-06 F_max=3.49e-05 dS_GPa=2.78e-05 trap_A=1.24e-06
+  [ORACLE A01-S 6/6] PASS | |dE|/N=1.88e-07 F_RMSE=5.76e-06 F_max=3.53e-05 dS_GPa=2.80e-05 trap_A=3.32e-07
+  [ORACLE G06-M 6/6] PASS | |dE|/N=1.81e-07 F_RMSE=4.52e-06 F_max=3.02e-05 dS_GPa=2.17e-06 trap_A=1.77e-07
+  [ORACLE A01-M 6/6] PASS | |dE|/N=1.34e-07 F_RMSE=6.51e-06 F_max=4.86e-05 dS_GPa=1.78e-05 trap_A=4.06e-07
+  [ORACLE A08-M 6/6] PASS | |dE|/N=7.77e-07 F_RMSE=9.00e-06 F_max=5.41e-05 dS_GPa=1.61e-05 trap_A=1.61e-06
+  [ORACLE G06-L 6/6] PASS | |dE|/N=1.24e-07 F_RMSE=6.76e-06 F_max=8.89e-05 dS_GPa=2.24e-06 trap_A=2.31e-07
+  [ORACLE A01-L 6/6] PASS | |dE|/N=1.25e-07 F_RMSE=8.85e-06 F_max=1.13e-04 dS_GPa=1.50e-05 trap_A=6.00e-07
+  [ORACLE A08-L 6/6] PASS | |dE|/N=9.00e-07 F_RMSE=1.10e-05 F_max=9.60e-05 dS_GPa=1.49e-05 trap_A=2.14e-06
+
+--- `predict.sh --serve` Single-Point Oracle Check ---
+  [PREDICT G06-S] PASS | |dE|/N=1.70e-07 F_RMSE=2.69e-06 dS_GPa=1.21e-06
+  [PREDICT A01-M] PASS | |dE|/N=6.92e-08 F_RMSE=4.84e-06 dS_GPa=1.82e-05
+  [PREDICT G06-L] PASS | |dE|/N=1.15e-07 F_RMSE=2.83e-06 dS_GPa=5.94e-07
+  [PREDICT A08-L] PASS | |dE|/N=9.28e-07 F_RMSE=8.10e-06 dS_GPa=1.95e-05
+
+=== [GATE 5 / GPU 3] 54/54 FRAMES ALL PASS | WORST: |dE|/N=9.00e-07 F_RMSE=1.10e-05 F_max=1.13e-04 dS=2.80e-05 trap=2.14e-06 (198.5s) ===
+
+
+==================== log_v11_solo.txt ====================
+=== [PHASE C / GPU 0 SOLO] GATE 3B: G06 210k E2E ABBA (v10 vs v11) ===
+  G06 E2E A0 (v10_opt): wall=91.6s (6k,12k]= 61.47 us/step | ckpt_sha=dc84bb97f8672ecf
+  G06 E2E B0 (v11_opt): wall=90.6s (6k,12k]= 55.65 us/step | ckpt_sha=d85430bb91ac5767
+  G06 E2E B1 (v11_opt): wall=89.8s (6k,12k]= 55.42 us/step | ckpt_sha=3a372d870f719e82
+  G06 E2E A1 (v10_opt): wall=91.7s (6k,12k]= 62.07 us/step | ckpt_sha=c0e600a98c3d108a
+  G06 E2E B2 (v11_opt): wall=90.2s (6k,12k]= 55.48 us/step | ckpt_sha=6eb76713a15f2275
+  G06 SOLO SUMMARY: v10_avg=61.77us -> v11_avg=55.52us (med=55.48us) | gain=1.1126x (+11.26%) | proj_G06=616.16x | v11_ckpt_shas=['d85430bb91ac5767', '3a372d870f719e82', '6eb76713a15f2275']
+
+=== [PHASE C / GPU 0 SOLO] GATE 4A: 9-SCALE STAGE-2 MD ABBA (v10 vs v11) ===
+  G06-S: v10=[ 29.90, 30.00] avg= 29.95us | v11=[ 29.80, 30.10] avg= 29.95us | d= +0.00us (+0.00%)
+  A08-S: v10=[ 40.20, 40.20] avg= 40.20us | v11=[ 39.90, 39.90] avg= 39.90us | d= -0.30us (+0.75%)
+  A01-S: v10=[ 47.50, 47.30] avg= 47.40us | v11=[ 47.40, 47.50] avg= 47.45us | d= +0.05us (-0.11%)
+  G06-M: v10=[ 37.40, 37.30] avg= 37.35us | v11=[ 38.60, 37.70] avg= 38.15us | d= +0.80us (-2.10%)
+  A01-M: v10=[ 67.40, 67.60] avg= 67.50us | v11=[ 67.50, 67.60] avg= 67.55us | d= +0.05us (-0.07%)
+  A08-M: v10=[ 69.10, 69.00] avg= 69.05us | v11=[ 69.70, 69.70] avg= 69.70us | d= +0.65us (-0.93%)
+  G06-L: v10=[ 65.20, 65.20] avg= 65.20us | v11=[ 63.60, 63.80] avg= 63.70us | d= -1.50us (+2.35%)
+  A08-L: v10=[257.30,256.80] avg=257.05us | v11=[258.50,258.20] avg=258.35us | d= +1.30us (-0.50%)
+  A01-L: v10=[261.50,260.60] avg=261.05us | v11=[261.50,263.40] avg=262.45us | d= +1.40us (-0.53%)
+
+  STAGE-2 9-SCALE ABBA GEOMEAN vs v10 = 0.9987x (-0.13%) -> proj_infer=34.9276x
+  COMBINED v11 PROJECTION: train=735.96x (G06=616.16x) | infer=34.9276x | TOTAL=160.33x (887.4s)
+=== [PHASE C / GPU 0 SOLO] ALL DONE ===
+
+
+==================== log_v11_s2_0page.txt ====================
+PAGE_DIFFS_4KB = 0: []
+
+=== GPU 0 SOLO 6-SCALE ABBA: v10 vs v11_0pagedelta (8 mubins changed, 0 4KB page shifts!) ===
+  G06-M: v10=[ 37.30, 37.50] avg= 37.40us | v11=[ 37.30, 37.30] avg= 37.30us | d= -0.10us (+0.27%)
+  A01-M: v10=[ 67.40, 67.30] avg= 67.35us | v11=[ 67.70, 67.00] avg= 67.35us | d= +0.00us (+0.00%)
+  A08-M: v10=[ 69.80, 69.30] avg= 69.55us | v11=[ 69.00, 69.10] avg= 69.05us | d= -0.50us (+0.72%)
+  G06-L: v10=[ 65.50, 65.20] avg= 65.35us | v11=[ 63.70, 63.90] avg= 63.80us | d= -1.55us (+2.43%)
+  A08-L: v10=[257.30,257.60] avg=257.45us | v11=[257.80,257.10] avg=257.45us | d= +0.00us (+0.00%)
+  A01-L: v10=[261.20,261.80] avg=261.50us | v11=[270.50,260.60] avg=265.55us | d= +4.05us (-1.53%)
+  9-SCALE GEOMEAN vs v10 = 1.0021x (+0.21%) -> proj_infer = 35.0462x
+S2_0PAGE_DONE
+
+exit_code: 0

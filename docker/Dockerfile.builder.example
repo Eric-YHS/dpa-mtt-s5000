@@ -1,0 +1,28 @@
+# Example Stage-1 Builder Dockerfile (100% Offline CPU AOT Build on MTT S5000 Baseline Image)
+# Builds all native MTGPU (`mp_31`) LLVM IR `.mubin` kernels + C++17 MUSA shared libraries (`libdpa4c_train.so`, `libdpa4c_infer.so`)
+# from `docker/releases/<release>/src` (v10: 35+52+202=289 mubins; v11: 38+52+202=292 mubins) with ZERO GPU required at build time!
+#
+# Usage (local docker build from repository root):
+#   docker build -f docker/Dockerfile.builder.example --build-arg RELEASE=v11 -t dpa4-s5000-builder:v11 .
+
+FROM registry.dp.tech/dptech/dp/native/prod-4666715/4591218/dpa4-s5000-baseline:t4-r4-20261208
+
+ARG RELEASE=v11
+COPY docker/releases/${RELEASE}/src /tmp/dpa-src
+
+RUN mkdir -p /opt/dpa-opt/train_v7 /opt/dpa-opt/train_v8 \
+  && python3 /tmp/dpa-src/v7_train/build_train_engine.py --out-dir /opt/dpa-opt/train_v7 \
+  && python3 /tmp/dpa-src/v8_train/build_train_engine.py --out-dir /opt/dpa-opt/train_v8 \
+  && cp /opt/dpa-opt/train_v8/libdpa4c_train.so /opt/dpa-opt/libdpa4c_train.so \
+  && cp -a /opt/dpa-opt/train_v8/train_mubins /opt/dpa-opt/train_mubins \
+  && python3 /tmp/dpa-src/infer/build_infer_engine.py --out-dir /opt/dpa-opt \
+  && for f in train_fast.py dpa4c_train_client.py dpa4c_train_data.py \
+              infer_predict_fast.py infer_md_fast.py dpa4c_infer_client.py \
+              dpa4c_analytic_ref.py verify_dpa4c_math.py; do \
+       cp "/tmp/dpa-src/infer/$f" "/opt/dpa-opt/$f" && chmod 755 "/opt/dpa-opt/$f"; \
+     done \
+  && test -f /opt/dpa-opt/train_v7/libdpa4c_train.so \
+  && test -f /opt/dpa-opt/train_v8/libdpa4c_train.so \
+  && test -f /opt/dpa-opt/libdpa4c_train.so \
+  && test -f /opt/dpa-opt/libdpa4c_infer.so \
+  && rm -rf /tmp/dpa-src
